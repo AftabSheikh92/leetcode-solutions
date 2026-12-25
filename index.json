@@ -1,4 +1,12 @@
 {
+  "1/cpp": {
+    "difficulty": "Easy",
+    "id": 2224778428,
+    "lang": "cpp",
+    "number": 1,
+    "path": "Easy/0001-two-sum/cpp.cpp",
+    "slug": "two-sum"
+  },
   "20/cpp": {
     "difficulty": "Easy",
     "id": 2070872138,
