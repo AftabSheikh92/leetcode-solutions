@@ -1,0 +1,26 @@
+{
+  "20/cpp": {
+    "difficulty": "Easy",
+    "id": 2070872138,
+    "lang": "cpp",
+    "number": 20,
+    "path": "Easy/0020-valid-parentheses/cpp.cpp",
+    "slug": "valid-parentheses"
+  },
+  "21/cpp": {
+    "difficulty": "Easy",
+    "id": 2092314392,
+    "lang": "cpp",
+    "number": 21,
+    "path": "Easy/0021-merge-two-sorted-lists/cpp.cpp",
+    "slug": "merge-two-sorted-lists"
+  },
+  "704/cpp": {
+    "difficulty": "Easy",
+    "id": 2223671727,
+    "lang": "cpp",
+    "number": 704,
+    "path": "Easy/0704-binary-search/cpp.cpp",
+    "slug": "binary-search"
+  }
+}
