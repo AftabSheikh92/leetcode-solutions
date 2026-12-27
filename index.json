@@ -30,5 +30,13 @@
     "number": 704,
     "path": "Easy/0704-binary-search/cpp.cpp",
     "slug": "binary-search"
+  },
+  "9/cpp": {
+    "difficulty": "Easy",
+    "id": 2225180318,
+    "lang": "cpp",
+    "number": 9,
+    "path": "Easy/0009-palindrome-number/cpp.cpp",
+    "slug": "palindrome-number"
   }
 }
