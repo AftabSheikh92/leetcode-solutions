@@ -23,6 +23,14 @@
     "path": "Easy/0021-merge-two-sorted-lists/cpp.cpp",
     "slug": "merge-two-sorted-lists"
   },
+  "7/cpp": {
+    "difficulty": "Medium",
+    "lang": "cpp",
+    "number": 7,
+    "path": "Medium/0007-reverse-integer/cpp.cpp",
+    "slug": "reverse-integer",
+    "source": "manual"
+  },
   "704/cpp": {
     "difficulty": "Easy",
     "id": 2223671727,

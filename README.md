@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-5 solved problems · Latest accepted solution per language
+6 solved problems · Latest accepted solution per language
 
 ## Easy
 
