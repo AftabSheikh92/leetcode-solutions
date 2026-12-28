@@ -24,12 +24,13 @@
     "slug": "merge-two-sorted-lists"
   },
   "7/cpp": {
-    "difficulty": "Medium",
-    "lang": "cpp",
+    "id": 2226073965,
     "number": 7,
-    "path": "Medium/0007-reverse-integer/cpp.cpp",
     "slug": "reverse-integer",
-    "source": "manual"
+    "lang": "cpp",
+    "difficulty": "Medium",
+    "path": "Medium/0007-reverse-integer/cpp.cpp",
+    "sha256": "c5ffd872fa63640a34481e87d32446ba06dc8e02f6bb2723537399bd4835df4d"
   },
   "704/cpp": {
     "difficulty": "Easy",
