@@ -47,5 +47,14 @@
     "number": 9,
     "path": "Easy/0009-palindrome-number/cpp.cpp",
     "slug": "palindrome-number"
+  },
+  "69/cpp": {
+    "id": 2226849580,
+    "number": 69,
+    "slug": "sqrtx",
+    "lang": "cpp",
+    "difficulty": "Easy",
+    "path": "Easy/0069-sqrtx/cpp.cpp",
+    "sha256": "45d19c3544467f839098e7f7ffa6cfce70f6148d400a34e7d7dfef759631589a"
   }
 }
