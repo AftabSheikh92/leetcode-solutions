@@ -56,5 +56,14 @@
     "difficulty": "Easy",
     "path": "Easy/0069-sqrtx/cpp.cpp",
     "sha256": "45d19c3544467f839098e7f7ffa6cfce70f6148d400a34e7d7dfef759631589a"
+  },
+  "26/cpp": {
+    "id": 2227606353,
+    "number": 26,
+    "slug": "remove-duplicates-from-sorted-array",
+    "lang": "cpp",
+    "difficulty": "Easy",
+    "path": "Easy/0026-remove-duplicates-from-sorted-array/cpp.cpp",
+    "sha256": "1213d74899dd379bd11631950b731b0fb2ba12d295f941b4d0350103ed951927"
   }
 }
