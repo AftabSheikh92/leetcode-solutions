@@ -1,71 +1,6 @@
 # LeetCode solutions
 
-8 solved problems · Latest accepted solution per language
-
-<!-- GITDIAGRAM:START -->
-## 🏗️ Architecture
-
-```mermaid
-flowchart TD
-
-subgraph group_submission_import["Submission import"]
-  node_submitter(("Submitter"))
-  node_import_py_importer["import.py importer<br/>[import.py]"]
-end
-
-subgraph group_solution_archive["Solution archive"]
-  node_two_sum_solution["Two Sum solution<br/>[cpp.cpp]"]
-  node_palindrome_number_solution["Palindrome Number solution<br/>[cpp.cpp]"]
-  node_valid_parentheses_solution["Valid Parentheses solution<br/>[cpp.cpp]"]
-  node_merge_two_sorted_lists_solution["Merge Two Sorted Lists solution<br/>[cpp.cpp]"]
-  node_remove_duplicates_solution["Remove Duplicates solution<br/>[cpp.cpp]"]
-  node_sqrtx_solution["SqrtX solution<br/>[cpp.cpp]"]
-  node_binary_search_solution["Binary Search solution<br/>[cpp.cpp]"]
-  node_reverse_integer_solution["Reverse Integer solution<br/>[cpp.cpp]"]
-end
-
-subgraph group_generated_catalog["Generated catalog"]
-  node_readme_md_catalog["README.md catalog"]
-  node_index_json[("index.json")]
-end
-
-node_submitter -->|"supplies accepted submissions"| node_import_py_importer
-node_import_py_importer -->|"writes solution"| node_two_sum_solution
-node_import_py_importer -->|"writes solution"| node_palindrome_number_solution
-node_import_py_importer -->|"writes solution"| node_valid_parentheses_solution
-node_import_py_importer -->|"writes solution"| node_merge_two_sorted_lists_solution
-node_import_py_importer -->|"writes solution"| node_remove_duplicates_solution
-node_import_py_importer -->|"writes solution"| node_sqrtx_solution
-node_import_py_importer -->|"writes solution"| node_binary_search_solution
-node_import_py_importer -->|"writes solution"| node_reverse_integer_solution
-node_import_py_importer -->|"regenerates catalog"| node_readme_md_catalog
-node_import_py_importer -->|"records metadata"| node_index_json
-
-click node_import_py_importer "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/import.py"
-click node_two_sum_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0001-two-sum/cpp.cpp"
-click node_palindrome_number_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0009-palindrome-number/cpp.cpp"
-click node_valid_parentheses_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0020-valid-parentheses/cpp.cpp"
-click node_merge_two_sorted_lists_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0021-merge-two-sorted-lists/cpp.cpp"
-click node_remove_duplicates_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0026-remove-duplicates-from-sorted-array/cpp.cpp"
-click node_sqrtx_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0069-sqrtx/cpp.cpp"
-click node_binary_search_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Easy/0704-binary-search/cpp.cpp"
-click node_reverse_integer_solution "https://github.com/AftabSheikh92/leetcode-solutions/blob/main/Medium/0007-reverse-integer/cpp.cpp"
-
-classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
-classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
-classDef toneAmber fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#78350f
-classDef toneMint fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#14532d
-classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
-classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
-classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
-class node_submitter,node_import_py_importer toneBlue
-class node_two_sum_solution,node_palindrome_number_solution,node_valid_parentheses_solution,node_merge_two_sorted_lists_solution,node_remove_duplicates_solution,node_sqrtx_solution,node_binary_search_solution,node_reverse_integer_solution toneAmber
-class node_readme_md_catalog,node_index_json toneMint
-```
-
-[Open in GitDiagram](https://gitdiagram.com/AftabSheikh92/leetcode-solutions)
-<!-- GitDiagram source 7422e789acdf39bf7d0e97b1303adc60f6777ca5e4eb9bbba446b81ab96713a2 -->
-<!-- GITDIAGRAM:END -->
+9 solved problems · Latest accepted solution per language
 
 ## Easy
 
@@ -83,6 +18,7 @@ class node_readme_md_catalog,node_index_json toneMint
 
 | # | Problem | Code |
 |---:|---|---|
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [cpp](Medium/0002-add-two-numbers/cpp.cpp) |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [cpp](Medium/0007-reverse-integer/cpp.cpp) |
 
 ## Hard
