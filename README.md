@@ -1,6 +1,8 @@
 # LeetCode solutions
 
+<!-- LEETCODE:COUNT:START -->
 9 solved problems · Latest accepted solution per language
+<!-- LEETCODE:COUNT:END -->
 
 <!-- GITDIAGRAM:START -->
 ## 🏗️ Architecture
@@ -63,6 +65,7 @@ class node_leetcode_harness,node_two_sum,node_palindrome_number,node_valid_paren
 <!-- GitDiagram source f18c209b41dc5efaaf53bc72bfc444735fec2910fd0692c4220824131dca16c3 -->
 <!-- GITDIAGRAM:END -->
 
+<!-- LEETCODE:TABLES:START -->
 ## Easy
 
 | # | Problem | Code |
@@ -86,3 +89,4 @@ class node_leetcode_harness,node_two_sum,node_palindrome_number,node_valid_paren
 
 | # | Problem | Code |
 |---:|---|---|
+<!-- LEETCODE:TABLES:END -->
