@@ -74,5 +74,23 @@
     "difficulty": "Medium",
     "path": "Medium/0002-add-two-numbers/cpp.cpp",
     "sha256": "84fb4ebd1b9f085bf32f49cf6950b0fee6d2787ebfbc0cde0d540517193fc195"
+  },
+  "10/cpp": {
+    "id": 2229718648,
+    "number": 10,
+    "slug": "regular-expression-matching",
+    "lang": "cpp",
+    "difficulty": "Hard",
+    "path": "Hard/0010-regular-expression-matching/cpp.cpp",
+    "sha256": "e85e9a649276bb297fb90f3cc50f24975da58678cce780a8db8dcecc4d423e80"
+  },
+  "8/cpp": {
+    "id": 2229063278,
+    "number": 8,
+    "slug": "string-to-integer-atoi",
+    "lang": "cpp",
+    "difficulty": "Medium",
+    "path": "Medium/0008-string-to-integer-atoi/cpp.cpp",
+    "sha256": "67563cc311f972c9146e1c8d7ac96f44a0f5fc3b9fb135d6315a7ee58a3887f1"
   }
 }
