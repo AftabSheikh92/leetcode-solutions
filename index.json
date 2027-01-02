@@ -92,5 +92,14 @@
     "difficulty": "Medium",
     "path": "Medium/0008-string-to-integer-atoi/cpp.cpp",
     "sha256": "67563cc311f972c9146e1c8d7ac96f44a0f5fc3b9fb135d6315a7ee58a3887f1"
+  },
+  "4/cpp": {
+    "id": 2230611330,
+    "number": 4,
+    "slug": "median-of-two-sorted-arrays",
+    "lang": "cpp",
+    "difficulty": "Hard",
+    "path": "Hard/0004-median-of-two-sorted-arrays/cpp.cpp",
+    "sha256": "fe80b2996b12bff871a5296e2a3e0e7f8afd09f92f1f0a2c6890682252b76d61"
   }
 }
